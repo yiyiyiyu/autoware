@@ -29,3 +29,10 @@ node_modules/
 
 # Autoware Index
 repositories/autoware-index.repos
+
+# 本项目本地生成（不入库）
+/autoware_data/
+/build/
+/install/
+/log/
+/src/
